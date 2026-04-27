@@ -1,0 +1,11 @@
+# Archivos de estado de Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Variables sensibles
+*.tfvars
+*.tfvars.json
+
+# Archivos de log
+*.log

@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════════════════════════════
+#  00-prerequisites/terraform.tfvars
+#
+#  Este stack se ejecuta UNA SOLA VEZ antes de todos los demás.
+#  Solo necesitas los IDs de las cuentas AWS y el nombre del bucket.
+# ═══════════════════════════════════════════════════════════════════
+
+environment  = "dev"
+project      = "eks-migration"
+owner        = "platform-team"
+cost_center  = "CC-1001"
+aws_region   = "us-east-1"
+
+# El rol con el que ejecutarás este script desde tu máquina
+# (debe tener permisos para crear IAM, S3, KMS, DynamoDB en la cuenta DevOps)
+devops_role_arn = "arn:aws:iam::333333333333:role/BootstrapAdminRole"
+
+# IDs de tus cuentas AWS (solo el número de 12 dígitos)
+dev_account_id        = "111111111111"
+networking_account_id = "222222222222"
+devops_account_id     = "333333333333"
+
+# Nombre único global del bucket S3
+tf_state_bucket_name = "my-company-tf-state"
+tf_lock_table_name   = "tf-state-lock"
